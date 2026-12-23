@@ -1,0 +1,10 @@
+{
+  "name": "smiu-allocator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SMIU Timetable & Classroom Allocator — browser-based AI search visualizer (no external dependencies).",
+  "scripts": {
+    "test": "node --test"
+  }
+}

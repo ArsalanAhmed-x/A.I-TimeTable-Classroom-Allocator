@@ -1,0 +1,79 @@
+/* Design tokens for the "Futuristic Glass Lab" theme.
+   Palette: soft light grey-white base, hot pink, violet/indigo, icy-blue glow.
+   Black is reserved strictly for the main "Run Search" pill and small round action buttons. */
+
+:root {
+  /* Core palette */
+  --bg-outer: #e7e9f0;
+  --bg-base: #eef0f6;
+  --bg-surface: #f7f8fc;
+  --ink: #151722;
+  --ink-muted: #52576b;
+  --ink-subtle: #737991;
+  --pure-black: #0c0d12;
+  --pure-white: #ffffff;
+
+  /* Accent colors */
+  --pink: #ff5ca8;
+  --pink-strong: #ff4599;
+  --pink-soft: rgba(255, 92, 168, 0.24);
+  --violet: #7b61ff;
+  --indigo: #5f6bff;
+  --ice: #62e3ff;
+  --ice-deep: #0ea5e9;
+  --ice-soft: rgba(98, 227, 255, 0.22);
+
+  /* Semantic colors */
+  --status-ok: #0d9488;
+  --status-ok-bg: rgba(13, 148, 136, 0.12);
+  --status-warn: #b45309;
+  --status-warn-bg: rgba(245, 158, 11, 0.14);
+  --status-err: #be123c;
+  --status-err-bg: rgba(244, 63, 94, 0.14);
+
+  /* Frosted glass surfaces */
+  --glass-bg: rgba(255, 255, 255, 0.62);
+  --glass-bg-strong: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.9);
+  --glass-line: rgba(108, 114, 140, 0.16);
+  --glass-shadow: 0 18px 42px rgba(45, 50, 88, 0.11), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --glass-blur: blur(18px);
+
+  /* Search graph node colors */
+  --node-start: #7b61ff;
+  --node-expanded: #38bdf8;
+  --node-frontier: #a5b4fc;
+  --node-goal: #0d9488;
+  --node-best: #ff4599;
+
+  /* Typography (zero external CDN fonts) */
+  --font-sans: "Segoe UI", "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+
+  /* Radii & cuts */
+  --radius-card: 22px;
+  --radius-pill: 999px;
+  --radius-sm: 12px;
+  --frame-cut: 26px;
+
+  /* Motion */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 320ms;
+  --float-duration: 7s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+    --float-duration: 0s;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
